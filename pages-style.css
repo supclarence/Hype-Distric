@@ -10,6 +10,7 @@ header{
     font-family:Niagara Engraved;
     padding:4px;
     width:100%;
+    box-sizing:border-box;
     text-align: center;
 }
 
